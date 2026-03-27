@@ -1,0 +1,925 @@
+{
+  "meta": {
+    "target": "shop-xpress-bay.vercel.app",
+    "scan_time": "2026-03-18T21:57:15.882646",
+    "modules_run": [
+      "whois",
+      "dns",
+      "subdomain"
+    ]
+  },
+  "whois": {
+    "domain_whois": {
+      "registrar": null,
+      "creation_date": "None",
+      "expiration_date": "None",
+      "updated_date": "None",
+      "name_servers": null,
+      "status": null,
+      "emails": null,
+      "dnssec": null,
+      "org": null,
+      "country": null,
+      "raw": "Socket not responding: [Errno 11001] getaddrinfo failed"
+    },
+    "ip_info": {
+      "ip": "64.29.17.67",
+      "isp": "Amazon.com, Inc.",
+      "org": "Vercel, Inc",
+      "as": "AS16509 Amazon.com, Inc.",
+      "country": "United States",
+      "region": "California",
+      "city": "Walnut",
+      "hosting": "Amazon"
+    }
+  },
+  "dns": {
+    "records": {
+      "A": [
+        "64.29.17.131",
+        "216.198.79.131"
+      ],
+      "AAAA": [],
+      "MX": [],
+      "NS": [],
+      "TXT": [],
+      "CNAME": [],
+      "SOA": [],
+      "CAA": []
+    },
+    "zone_transfer": {
+      "attempted": false,
+      "vulnerable": false,
+      "records": []
+    },
+    "mail_security": {
+      "spf": null,
+      "dmarc": null,
+      "dkim_selector_found": false
+    },
+    "analysis": [
+      {
+        "severity": "INFO",
+        "finding": "No MX records - domain does not accept email"
+      }
+    ]
+  },
+  "subdomains": {
+    "found": [
+      {
+        "subdomain": "remote.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "www.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "mail.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "blog.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ns1.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ns2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "webmail.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "secure.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "server.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "smtp.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "test.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ftp.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "m.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "shop.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "vpn.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ns.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "host.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "portal.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ww1.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "mail2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "support.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "api.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "dev.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "forum.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "bbs.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "email.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "cdn.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "static.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "admin.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "media.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "demo.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "images.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "img.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "beta.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "gateway.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "staging.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "apps.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "app.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "web.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "cloud.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "login.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "intranet.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "internal.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "sso.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "help.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "status.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "backend.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "database.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "db.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "gitlab.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "mysql.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "monitor.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "panel.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "dashboard.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "auth.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "jenkins.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "docs.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "wiki.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "jira.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "git.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "grafana.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "prometheus.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.131",
+          "64.29.17.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "confluence.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "k8s.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "kubernetes.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "deploy.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "docker.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "cd.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "legacy.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ci.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "registry.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "old.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "v1.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "v2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "new.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "api2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "preprod.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "uat.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ww3.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "www2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "prod.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "smtp2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "mx.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "mx1.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "mail3.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "imap.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "mx2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "ww2.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "exchange.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "autodiscover.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "whm.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "pop3.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "pop.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "plesk.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.195",
+          "64.29.17.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "phpmyadmin.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.67",
+          "216.198.79.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "webdisk.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "webftp.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "cpanel.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.195",
+          "216.198.79.195"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "backup.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "files.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "assets.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "dl.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.3",
+          "216.198.79.3"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "downloads.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.67",
+          "64.29.17.67"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "upload.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "storage.shop-xpress-bay.vercel.app",
+        "ips": [
+          "64.29.17.131",
+          "216.198.79.131"
+        ],
+        "source": "bruteforce"
+      },
+      {
+        "subdomain": "uploads.shop-xpress-bay.vercel.app",
+        "ips": [
+          "216.198.79.3",
+          "64.29.17.3"
+        ],
+        "source": "bruteforce"
+      }
+    ],
+    "total": 106,
+    "sources": {
+      "bruteforce": 106,
+      "certificate_transparency": 0
+    },
+    "wordlist_size": 106
+  }
+}
